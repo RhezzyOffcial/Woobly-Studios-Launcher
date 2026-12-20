@@ -4,7 +4,7 @@
       "id": "field-goals",
       "name": "Field Goals!",
       "description": "A football game from Woobly Studios.",
-      "version": "Beta-1.0.0",
+      "version": "Beta-1.1.0",
       "downloadUrl": "https://github.com/RhezzyOffcial/Woobly-Studios-Launcher/releases/download/Beta-1/Field.Goals.zip",
       "executable": "Field Goals/FieldGoals.exe",
       "genre": "Sports",
